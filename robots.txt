@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faithflowtech.github.io/sanctuary-of-praise/sitemap.xml
