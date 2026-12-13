@@ -39,7 +39,7 @@ fr: {
   "cta.gallery": "Voir la galerie",
   "cta.give": "Donner maintenant",
   "cta.directions": "Itinéraire",
-  "cta.channel": "Regarder nos vidéos sur Facebook",
+  "cta.channel": "Visiter la chaîne YouTube",
   "cta.facebook": "Suivre sur Facebook",
   "cta.group": "Rejoindre le groupe Facebook",
 
@@ -113,8 +113,8 @@ fr: {
 
   "hsermon.kicker": "Dernier message",
   "hsermon.title": "Regardez le message le plus récent",
-  "hsermon.lede": "Nos cultes et enseignements sont diffusés en direct sur Facebook, puis publiés en rediffusion. Touchez le lecteur pour regarder le message le plus récent.",
-  "hsermon.frame": "Regarder les cultes du Sanctuaire de Louange sur Facebook",
+  "hsermon.lede": "Nos cultes et enseignements sont publiés sur notre chaîne YouTube. Le message le plus récent apparaît ici automatiquement.",
+  "hsermon.frame": "Dernière vidéo publiée sur la chaîne YouTube du Sanctuaire de Louange",
 
   "hevents.kicker": "Événements",
   "hevents.title": "Prochains rendez-vous spéciaux",
@@ -197,15 +197,15 @@ fr: {
   /* ---------- Sermons ---------- */
   "sermons.kicker": "Sermons",
   "sermons.title": "Sermons et enseignements à Edmonton",
-  "sermons.lede": "Tous nos cultes et enseignements sont diffusés en direct sur notre page Facebook, chaque dimanche et chaque mercredi, puis publiés en rediffusion. Suivez la page « RCCG SANCTUARY OF PRAISE » pour regarder chaque message.",
+  "sermons.lede": "Tous nos cultes et enseignements sont publiés sur notre chaîne YouTube. Cette page se met à jour automatiquement : chaque nouveau message y apparaît dès sa publication.",
   "sermons.imgalt": "La congrégation pendant un culte au Sanctuaire de Louange",
-  "sermons.latest": "Nos messages sur Facebook",
-  "sermons.latest.p": "Les cultes en direct, les rediffusions et les enseignements de l'église sont publiés sur notre page Facebook. Touchez l'image pour ouvrir la page et choisir un message.",
-  "sermons.frame": "Regarder les sermons du Sanctuaire de Louange sur Facebook",
+  "sermons.latest": "Le plus récent en premier",
+  "sermons.latest.p": "Le lecteur ci-dessous présente toujours la dernière vidéo publiée sur la chaîne, suivie des précédentes. Appuyez sur lecture pour regarder, ou ouvrez la liste pour choisir un message.",
+  "sermons.frame": "Vidéos de la chaîne YouTube du Sanctuaire de Louange, de la plus récente à la plus ancienne",
   "sermons.live.t": "Nos cultes en direct",
   "sermons.live.p": "Nos services sont aussi diffusés en direct sur Facebook, sous le nom « RCCG SANCTUARY OF PRAISE », chaque dimanche et chaque mercredi aux heures des cultes.",
   "sermons.sub.t": "Ne manquez aucun message",
-  "sermons.sub.p": "Suivez notre page Facebook pour recevoir chaque nouveau message dès sa parution.",
+  "sermons.sub.p": "Abonnez-vous à la chaîne YouTube de l'église pour recevoir chaque nouveau message dès sa parution.",
 
   /* ---------- Events ---------- */
   "events.kicker": "Événements",
@@ -239,7 +239,7 @@ fr: {
   "gal.9": "Pasteure Julie Shako",
   "gal.10": "Le 6e anniversaire de l'église, 2024",
   "gallery.more.t": "Encore plus de moments",
-  "gallery.more.p": "Retrouvez nos cultes en vidéo, nos Reels et nos photos récentes sur Facebook.",
+  "gallery.more.p": "Retrouvez nos cultes en vidéo, nos Reels et nos photos récentes sur Facebook et YouTube.",
 
   /* ---------- Give ---------- */
   "give.kicker": "Donner",
@@ -317,7 +317,7 @@ en: {
   "cta.gallery": "View the Gallery",
   "cta.give": "Give Now",
   "cta.directions": "Get Directions",
-  "cta.channel": "Watch Our Videos on Facebook",
+  "cta.channel": "Visit the YouTube Channel",
   "cta.facebook": "Follow on Facebook",
   "cta.group": "Join the Facebook Group",
 
@@ -391,8 +391,8 @@ en: {
 
   "hsermon.kicker": "Latest Message",
   "hsermon.title": "Watch the Most Recent Message",
-  "hsermon.lede": "Our services and teachings stream live on Facebook and are then published for replay. Tap the player to watch the most recent message.",
-  "hsermon.frame": "Watch Sanctuary of Praise services on Facebook",
+  "hsermon.lede": "Our services and teachings are published on our YouTube channel. The newest message appears here automatically.",
+  "hsermon.frame": "Latest video published on the Sanctuary of Praise YouTube channel",
 
   "hevents.kicker": "Events",
   "hevents.title": "Coming Up at the Church",
@@ -475,15 +475,15 @@ en: {
   /* ---------- Sermons ---------- */
   "sermons.kicker": "Sermons",
   "sermons.title": "Sermons & Teachings in Edmonton",
-  "sermons.lede": "All our services and teachings stream live on our Facebook page every Sunday and Wednesday, then remain available for replay. Follow the page, RCCG SANCTUARY OF PRAISE, to watch every message.",
+  "sermons.lede": "All our services and teachings are published on our YouTube channel. This page updates itself: every new message appears here as soon as it is published.",
   "sermons.imgalt": "The congregation during a service at Sanctuary of Praise",
-  "sermons.latest": "Our Messages on Facebook",
-  "sermons.latest.p": "Live services, replays and teachings from the church are published on our Facebook page. Tap the image to open the page and choose a message.",
-  "sermons.frame": "Watch Sanctuary of Praise sermons on Facebook",
+  "sermons.latest": "Newest First",
+  "sermons.latest.p": "The player below always presents the latest video published on the channel, followed by the earlier ones. Press play to watch, or open the list to choose a message.",
+  "sermons.frame": "Videos from the Sanctuary of Praise YouTube channel, newest to oldest",
   "sermons.live.t": "Our Services Live",
   "sermons.live.p": "Our services also stream live on Facebook, as \u201CRCCG SANCTUARY OF PRAISE\u201D, every Sunday and Wednesday at service times.",
   "sermons.sub.t": "Never Miss a Message",
-  "sermons.sub.p": "Follow our Facebook page to receive every new message as soon as it is published.",
+  "sermons.sub.p": "Subscribe to the church's YouTube channel to receive every new message as soon as it is released.",
 
   /* ---------- Events ---------- */
   "events.kicker": "Events",
@@ -517,7 +517,7 @@ en: {
   "gal.9": "Pastor Julie Shako",
   "gal.10": "The church's 6th anniversary, 2024",
   "gallery.more.t": "More Moments",
-  "gallery.more.p": "Find our services on video, our Reels and our latest photos on Facebook.",
+  "gallery.more.p": "Find our services on video, our Reels and our latest photos on Facebook and YouTube.",
 
   /* ---------- Give ---------- */
   "give.kicker": "Give",
