@@ -319,3 +319,8 @@ section{padding:clamp(70px,9vw,118px) 0}
   .topbar .tb-right{display:none}
   .btn-give{display:none}
 }
+
+.video-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+a.fb-watch{display:block;text-decoration:none}
+.fb-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;background:var(--gold,#f5a800);color:#221a3d;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s ease}
+a.fb-watch:hover .fb-play{transform:translate(-50%,-50%) scale(1.07)}
