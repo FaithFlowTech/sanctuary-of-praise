@@ -324,3 +324,36 @@ section{padding:clamp(70px,9vw,118px) 0}
 a.fb-watch{display:block;text-decoration:none}
 .fb-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:86px;height:86px;border-radius:50%;background:var(--gold,#f5a800);color:#221a3d;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:transform .25s ease}
 a.fb-watch:hover .fb-play{transform:translate(-50%,-50%) scale(1.07)}
+
+/* ============================================================
+   READABILITY PASS — Dec 13, 2026 (Tunde's direction)
+   Audit found: micro-labels at 12-14px (uppercase kickers, day
+   labels, role lines), gold text on light backgrounds at about
+   3:1 contrast (below the 4.5:1 readability standard), and
+   violet micro-labels at a borderline 4.6:1. This block raises
+   the root scale, lifts every small label, and moves gold and
+   violet label text to shades that pass on light backgrounds.
+   ============================================================ */
+html{font-size:17.5px}
+:root{--gold-text:#8a5f0c}
+.kicker{font-size:.84rem}
+.topbar{font-size:.93rem}
+.brand-sub{font-size:.85rem;color:var(--violet-deep)}
+.main-nav a{font-size:.99rem}
+.lang-toggle{font-size:.92rem}
+.btn{font-size:1rem}
+.hm-label{font-size:.84rem}
+.card .card-day{font-size:.85rem;color:var(--gold-text)}
+.time-cell .tc-day{font-size:.84rem}
+.verse-ref{font-size:.92rem;color:var(--gold-text)}
+.belief .b-ref{font-size:.92rem;color:var(--gold-text)}
+.event-date .ed-m{font-size:.85rem;color:var(--violet-deep)}
+.event-meta{font-size:.96rem}
+.pastor-card .pc-role{font-size:.85rem;color:var(--violet-deep)}
+.pending-chip{font-size:.87rem;color:var(--gold-text)}
+.form-note{font-size:.96rem}
+.field label{font-size:.96rem}
+.moment .m-tag{font-size:.98rem}
+.moment .m-play{font-size:.88rem}
+.g-item figcaption{font-size:.97rem}
+.footer-bottom{font-size:.95rem}
